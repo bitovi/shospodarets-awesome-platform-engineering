@@ -6,7 +6,7 @@
   },
   "devDependencies": {
     "lint-staged": "^13.1.0",
-	"awesome-lint": "^0.18.1",
+	"awesome-lint": "^2.3.0",
 	"husky": "^8.0.3"
   }
 }
